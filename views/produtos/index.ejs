@@ -1,0 +1,17 @@
+<%- include('../partials/header') %>
+
+<h1>Produtos</h1>
+
+<a href="/produtos/novo" class="btn">Novo Produto</a>
+
+<ul>
+    <% produtos.forEach((p, i) => { %>
+        <li>
+            <%= p.nome %> - R$ <%= p.preco %>
+            <a href="/produtos/editar/<%= i %>">Editar</a>
+            <a href="/produtos/deletar/<%= i %>">Excluir</a>
+        </li>
+    <% }) %>
+</ul>
+
+<%- include('../partials/footer') %>

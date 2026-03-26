@@ -1,0 +1,11 @@
+<%- include('../partials/header') %>
+
+<h1>Editar Produto</h1>
+
+<form method="POST">
+    <input name="nome" value="<%= produto.nome %>">
+    <input name="preco" value="<%= produto.preco %>">
+    <button>Salvar</button>
+</form>
+
+<%- include('../partials/footer') %>
